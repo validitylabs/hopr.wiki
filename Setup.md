@@ -18,7 +18,7 @@
     "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
 ```
 
-Now either grab some ropsten test ether at the [facuet](https://faucet.ropsten.be/) or send yourself some from another account.
+Now either grab some ropsten test ether at the [faucet](https://faucet.ropsten.be/) or send yourself some from another account.
 
 Note: it is heavily recommended to `NOT` use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
 
@@ -33,11 +33,57 @@ Note: it is heavily recommended to `NOT` use this account for mainnet ether as t
 ```
 5. Whitelist the contract address specified in the `README` page
 
-# Linux
+# Requirements
 
-# Mac
+## Ubuntu Linux
+TLDR: just run the following script to set everything up in on go. For the longer annotated version see the step-by-step instructions below:
+```sh
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+. ~/.bashrc
+nvm install --lts
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+apt update && apt -y upgrade && apt -y install yarn
+apt install -y python-minimal
+apt install -y build-essential
+```
 
-# Windows
+The annotated version of the above script if you rather understand what you are doing:
+1. Install [nvm](https://github.com/nvm-sh/nvm):
+```sh
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+```
+2. Refresh your `.bashrc` file which now got updated by the `nvm` installer:
+```sh
+. ~/.bashrc
+```
+Alternatively you could log out of your shell and open it again to have nvm set up.
+3. Install the latest long-term support (LTS) version NodeJS:
+```sh
+ nvm install --lts
+```
+4. Make sure the latest LTS version got installed (currently v10.16.0)
+```sh
+node --version
+````
+5. Install [yarn](https://yarnpkg.com/en/docs/install):
+```
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+apt update && apt -y upgrade && apt -y install yarn
+```
+6. Install python2 (dependency for the [node-gyp](https://github.com/nodejs/node-gyp) package that a dependency requires)
+```sh
+apt install -y python-minimal
+```
+7. Install [build-essential](https://packages.ubuntu.com/xenial/build-essential)
+```sh
+apt install -y build-essential
+```
+
+## Mac
+
+## Windows
 
 The following Windows setup goes faster when one utilizes Chocolatey (a Windows Package Manager).
 
@@ -48,7 +94,7 @@ Required software packages:
 * Visual Studio Code (recommended or your IDE of choice)
 * solc (Solidity Compiler)
 
-## Instructions:
+### Instructions:
 
 1. Install: [Chocolatey](https://chocolatey.org/install)
 2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/)
@@ -65,7 +111,7 @@ Verify node is working via: `node --version`.
 
 Note: You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
 
-## Prepping Node 11.X
+### Prepping Node 11.X
 
 8. Run: `npm install --global windows-build-tools`
 9. Run: `npm install --global yarn`
@@ -73,7 +119,6 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 At this point, `yarn install` should run successfully. 
 
 Follow the rest of the steps located in the [README](../#executing) to run Hopr
-
 
 
 
