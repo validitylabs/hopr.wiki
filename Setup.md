@@ -1,14 +1,17 @@
 This is a summary of setup-related tasks
 
 ## Table of contents
-- [Private Key Generation](#private-key-generation)
-- [Infura](#infura)
+- [Infrastructure](#infrastructure)
+  * [Private Key Generation](#private-key-generation)
+  * [Infura](#infura)
 - [Requirements](#requirements)
   * [Ubuntu Linux](#ubuntu-linux)
   * [Mac](#mac)
   * [Windows](#windows)
     + [Instructions:](#instructions-)
     + [Prepping Node 11.X](#prepping-node-11x)
+- [Commit messages](#commit-messages)
+  * [Which emoji to use?](#which-emoji-to-use-)
 
 # Infrastructure
 ## Private Key Generation
