@@ -1,13 +1,17 @@
-🚧 Setup required per your environment  👷‍♂️
+This is a summary of setup-related tasks
 
 ## Table of contents
-- [Private Key Generation](#PrivateKeyGeneration)
-- [Infura](#Infura)
-- [Linux](#Linux)
-- [Mac](#Mac)
-- [Windows](#Windows)  
+- [Private Key Generation](#private-key-generation)
+- [Infura](#infura)
+- [Requirements](#requirements)
+  * [Ubuntu Linux](#ubuntu-linux)
+  * [Mac](#mac)
+  * [Windows](#windows)
+    + [Instructions:](#instructions-)
+    + [Prepping Node 11.X](#prepping-node-11x)
 
-# PrivateKeyGeneration
+# Infrastructure
+## Private Key Generation
 
 1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
 2. Scroll to the bottom, click `generate`
@@ -22,7 +26,7 @@ Now either grab some ropsten test ether at the [faucet](https://faucet.ropsten.b
 
 Note: it is heavily recommended to `NOT` use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
 
-# Infura
+## Infura
 
 1. Navigate to [Infura](infura.io) to create a new account or login with your existing account.
 2. If you're not already, navigate to your `Dashboard`
@@ -120,5 +124,58 @@ At this point, `yarn install` should run successfully.
 
 Follow the rest of the steps located in the [README](../#executing) to run Hopr
 
+# Commit messages
 
+We use emojjis to provide an easy visual representation of our commit types. Prepend every commit message with an emoji of this form: `<emoji> commit message`. For commits with multiple types, use `<emoji><emoji2> commit message`.
 
+On OSX press `CTRL` + `CMD` + `SPACE` to show the emoji palette. 
+
+On Windows press `WINDOWS` + `PERIOD` or `WINDOWS` + `SEMICOLON`
+
+## Which emoji to use?
+<table>
+    <tbody>
+        <tr>
+            <td>Commit type</td><td>Emoji</td>
+        </tr>
+        <tr>
+            <td>Initial commit</td><td>🎉 party popper</td>
+        </tr>
+        <tr>
+            <td>New feature</td><td>✨ sparkles</td>
+        </tr>
+        <tr>
+            <td>Bug fix</td><td>🐛 bug</td>
+        </tr>
+        <tr>
+            <td>Documentation</td><td>📚 books</td>
+        </tr>
+        <tr>
+            <td>Tests</td><td>🚨 police car's light</td>
+        </tr>
+        <tr>
+            <td>Refactoring</td><td>♻️ recycling symbol</td>
+        </tr>
+        <tr>
+            <td>Tooling</td><td>🔧 wrench</td>
+        </tr>
+        <tr>
+            <td>Work in progress (WIP)</td><td>🚧 construction sign</td>
+        </tr>
+        <tr>
+            <td>Cosmetic change</td><td>🎨 artist palette</td>
+        </tr>
+        <tr>
+            <td>Breaking change</td><td>💣 bomb</td>
+        </tr>
+        <tr>
+            <td>Deprecation</td><td>💩 pile of poop</td>
+        </tr>
+        <tr>
+            <td>Version tag</td><td>🔖 bookmark</td>
+        </tr>
+        <tr>
+            <td>Internationalization</td><td>🌐 globe with meridians</td>
+        </tr>
+    </tbody>
+<table>
